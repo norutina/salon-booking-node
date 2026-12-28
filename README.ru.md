@@ -4,6 +4,8 @@
 
 [English version](README.md) · [Портфолио: tohadev.pro](https://tohadev.pro)
 
+<img src="docs/demo.webp" width="360" alt="Клиент записывается на стрижку, владелец подтверждает">
+
 | Запись | Подтверждение | Админка |
 | --- | --- | --- |
 | ![Выбор времени](docs/booking.png) | ![Запись создана](docs/done.png) | ![День салона](docs/admin.png) |

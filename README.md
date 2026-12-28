@@ -4,6 +4,8 @@ A booking site for a beauty salon: the client picks a service, a master and a fr
 
 [Русская версия](README.ru.md) · [Portfolio: tohadev.pro](https://tohadev.pro)
 
+<img src="docs/demo.webp" width="360" alt="A client books a haircut, the owner confirms it">
+
 | Booking | Confirmation | Admin page |
 | --- | --- | --- |
 | ![Choosing a time](docs/booking.png) | ![Booking confirmed](docs/done.png) | ![The day of the salon](docs/admin.png) |

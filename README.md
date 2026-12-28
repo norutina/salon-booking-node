@@ -2,7 +2,7 @@
 
 A booking site for a beauty salon: the client picks a service, a master and a free time, the owner gets a Telegram message and sees the day on an admin page. Website and server are in one small app with **no npm dependencies**.
 
-[Русская версия](README.ru.md) · [Portfolio: tohadev.pro](https://tohadev.pro)
+[Русская версия](README.ru.md) · [Norutina portfolio](https://tohadev.pro)
 
 <img src="docs/demo.webp" width="360" alt="A client books a haircut, the owner confirms it">
 
@@ -62,4 +62,4 @@ public/              website, no build step
 
 ---
 
-Made by Anton, [tohadev.pro](https://tohadev.pro). Need something like this for your business? Telegram: [@tohaxV](https://t.me/tohaxV)
+Made by [Norutina](https://tohadev.pro). Need something like this for your business? Telegram: [@tohaxV](https://t.me/tohaxV), email: [norutinadev@gmail.com](mailto:norutinadev@gmail.com)

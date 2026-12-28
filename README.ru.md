@@ -2,7 +2,7 @@
 
 Сайт записи для салона красоты: клиент выбирает услугу, мастера и свободное время, владелец получает сообщение в Telegram и видит весь день в админке. Сайт и сервер собраны в одно небольшое приложение **без npm-зависимостей**.
 
-[English version](README.md) · [Портфолио: tohadev.pro](https://tohadev.pro)
+[English version](README.md) · [Портфолио Norutina](https://tohadev.pro)
 
 <img src="docs/demo.webp" width="360" alt="Клиент записывается на стрижку, владелец подтверждает">
 
@@ -49,4 +49,4 @@ npm test
 
 ---
 
-Сделал Антон, [tohadev.pro](https://tohadev.pro). Нужно что-то похожее для бизнеса? Telegram: [@tohaxV](https://t.me/tohaxV)
+Разработка [Norutina](https://tohadev.pro). Нужно что-то похожее для бизнеса? Telegram: [@tohaxV](https://t.me/tohaxV), почта: [norutinadev@gmail.com](mailto:norutinadev@gmail.com)

@@ -1,0 +1,13 @@
+{
+  "name": "salon-booking-node",
+  "version": "1.0.0",
+  "description": "Online booking for a beauty salon: website, Node.js API, SQLite, Telegram notifications and an admin page. No npm dependencies.",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  }
+}

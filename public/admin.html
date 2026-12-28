@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Записи · Demo Salon</title>
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="admin">
+<header class="top"><a class="logo" href="/">Demo Salon</a><span class="role">Администратор</span></header>
+<main class="page wide">
+  <form class="card login" id="login" hidden>
+    <h2>Вход</h2>
+    <label><span>Пароль</span><input type="password" name="password" autocomplete="current-password" required></label>
+    <p class="error" id="error" role="alert"></p>
+    <button class="main">Войти</button>
+  </form>
+  <section id="board" hidden>
+    <div class="daybar"><button class="ghost" id="prev" aria-label="Предыдущий день">←</button><h1 id="day"></h1><button class="ghost" id="next" aria-label="Следующий день">→</button></div>
+    <div class="columns" id="columns"></div>
+  </section>
+</main>
+<script type="module" src="admin.js"></script>
+</body>
+</html>

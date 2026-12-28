@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6dfe0">
+<title>Demo Salon</title>
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="/">Demo Salon</a>
+  <nav class="langs" aria-label="Language">
+    <button data-lang="uk">UA</button><button data-lang="ru">RU</button><button data-lang="en">EN</button>
+  </nav>
+</header>
+
+<main class="page">
+  <section class="hero">
+    <h1 data-t="title"></h1>
+    <p data-t="lead"></p>
+  </section>
+
+  <form class="card" id="form" novalidate>
+    <fieldset class="step" id="s-service"><legend><i>1</i><span data-t="service"></span></legend><div class="services" id="services"></div></fieldset>
+    <fieldset class="step" id="s-master" hidden><legend><i>2</i><span data-t="master"></span></legend><div class="chips" id="masters"></div></fieldset>
+    <fieldset class="step" id="s-time" hidden><legend><i>3</i><span data-t="when"></span></legend>
+      <div class="days" id="days"></div>
+      <div class="times" id="times" aria-live="polite"></div>
+    </fieldset>
+    <fieldset class="step" id="s-contact" hidden><legend><i>4</i><span data-t="contact"></span></legend>
+      <label><span data-t="name"></span><input name="name" autocomplete="name" maxlength="60" required></label>
+      <label><span data-t="phone"></span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="067 000 00 00" maxlength="25" required></label>
+      <label class="trap" aria-hidden="true">Company site<input name="company_site" tabindex="-1" autocomplete="off"></label>
+      <p class="error" id="error" role="alert"></p>
+      <button class="main" id="submit"><span data-t="book"></span><b id="sum"></b></button>
+    </fieldset>
+  </form>
+
+  <section class="card done" id="done" hidden>
+    <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30"/><path d="M19 33l9 9 18-20"/></svg>
+    <h2 data-t="doneTitle"></h2>
+    <p class="ticket" id="ticket"></p>
+    <p data-t="doneText"></p>
+    <a class="ghost" id="manage" data-t="manage"></a>
+  </section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

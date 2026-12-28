@@ -1,0 +1,27 @@
+{
+  "name": "Demo Salon",
+  "timeZone": "Europe/Kyiv",
+  "currency": "₴",
+  "slotStepMinutes": 30,
+  "minNoticeMinutes": 60,
+  "daysAhead": 30,
+  "hours": {
+    "1": ["10:00", "20:00"],
+    "2": ["10:00", "20:00"],
+    "3": ["10:00", "20:00"],
+    "4": ["10:00", "20:00"],
+    "5": ["10:00", "20:00"],
+    "6": ["10:00", "18:00"]
+  },
+  "services": [
+    { "id": "haircut", "minutes": 60, "price": 600, "title": { "uk": "Стрижка", "ru": "Стрижка", "en": "Haircut" } },
+    { "id": "color", "minutes": 120, "price": 1800, "title": { "uk": "Фарбування", "ru": "Окрашивание", "en": "Colouring" } },
+    { "id": "styling", "minutes": 60, "price": 700, "title": { "uk": "Укладка", "ru": "Укладка", "en": "Styling" } },
+    { "id": "manicure", "minutes": 90, "price": 650, "title": { "uk": "Манікюр", "ru": "Маникюр", "en": "Manicure" } }
+  ],
+  "masters": [
+    { "id": "ira", "daysOff": [1], "services": ["haircut", "color", "styling"], "title": { "uk": "Іра", "ru": "Ира", "en": "Ira" } },
+    { "id": "max", "daysOff": [3], "services": ["haircut", "styling"], "title": { "uk": "Макс", "ru": "Макс", "en": "Max" } },
+    { "id": "lena", "daysOff": [5], "services": ["manicure"], "title": { "uk": "Олена", "ru": "Лена", "en": "Olena" } }
+  ]
+}
